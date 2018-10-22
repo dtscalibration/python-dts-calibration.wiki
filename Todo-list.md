@@ -22,6 +22,7 @@ Tests
 -----
 
 - Add dask test (as the tests do not use it because of the autoload of small files)
+- Either remove everything from codecov or make it work/update
 
 Readme/Contributing.rst
 -----------------------
@@ -35,5 +36,4 @@ Example notebooks
 - Show how slicing and basic math functions across (mean, min, max, std) work
 - More plot examples
 - Calibration report
-
 
