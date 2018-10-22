@@ -27,6 +27,7 @@ Tests
 Readme/Contributing.rst
 -----------------------
 
+- Clean up the README.rst. Refractor development content.
 - Add pandoc installation to guide of running tests
 - How to do a version upgrade
 - Minimum versions of the dependencies required?
