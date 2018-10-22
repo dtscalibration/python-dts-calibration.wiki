@@ -7,11 +7,33 @@ IO
 - Support Sensornet files
 - Set compression defaults for saving to netCDF
 - Use CF-conventions when saving to netCDF where possible
+- Check default timezone ('Etc\GMT')
+
+DataStore
+---------
+
+- use 'distance' instead of 'x' label.
+- order of dimensions in datastore should not matter
+- resample method (with attributes). Currently resampling returns an xarray.DataSet object
+- Check if xarray methods return a DataStore or DataSet
+- Change 'xarray.DataStore' object name to 'dtscalibration.DataStore'
+
+Tests
+-----
+
+- Add dask test (as the tests do not use it because of the autoload of small files)
+
+Readme/Contributing.rst
+-----------------------
+
+- Add pandoc installation to guide of running tests
+- How to do a version upgrade
 
 Example notebooks
 -----------------
 
 - Show how slicing and basic math functions across (mean, min, max, std) work
 - More plot examples
+- Calibration report
 
 
