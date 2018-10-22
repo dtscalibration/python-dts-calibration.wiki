@@ -17,6 +17,8 @@ DataStore
 - resample method (with attributes). Currently resampling returns an xarray.DataSet object
 - Check if xarray methods return a DataStore or DataSet
 - Change 'xarray.DataStore' object name to 'dtscalibration.DataStore'
+- Make sure different time coordinates are passed from the xml to the DataStore
+- Add the xml filename time to the DataStore
 
 Tests
 -----
