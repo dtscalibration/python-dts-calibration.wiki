@@ -19,6 +19,7 @@ DataStore
 - Change 'xarray.DataStore' object name to 'dtscalibration.DataStore'
 - Make sure different time coordinates are passed from the xml to the DataStore
 - Add the xml filename time to the DataStore
+- Xarray can do out of core computing. Why are memory errors still an issue? Write solution as example notebook.
 
 Tests
 -----
