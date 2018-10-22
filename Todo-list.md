@@ -29,6 +29,8 @@ Readme/Contributing.rst
 
 - Add pandoc installation to guide of running tests
 - How to do a version upgrade
+- Minimum versions of the dependencies required?
+- Support Python 3.7?
 
 Example notebooks
 -----------------
@@ -36,4 +38,3 @@ Example notebooks
 - Show how slicing and basic math functions across (mean, min, max, std) work
 - More plot examples
 - Calibration report
-
