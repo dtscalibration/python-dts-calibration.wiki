@@ -46,4 +46,4 @@ Example notebooks
 Calibration
 -----------
 
-- Use covariance from previous calibration
+- Use mean and covariance of calibration parameters from previous calibration
