@@ -42,3 +42,8 @@ Example notebooks
 - Show how slicing and basic math functions across (mean, min, max, std) work
 - More plot examples
 - Calibration report
+
+Calibration
+-----------
+
+- Use covariance from previous calibration
