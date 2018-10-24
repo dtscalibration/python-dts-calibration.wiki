@@ -39,7 +39,7 @@ Readme/Contributing.rst
 Example notebooks
 -----------------
 
-- [ ] Show how slicing and basic math functions across (mean, min, max, std) work
+- [x] Show how slicing and basic math functions across (mean, min, max, std) work
 - [ ] More plot examples
 - [ ] Calibration report
 - [ ] Also export the notebooks to scripts in Examples/Scripts
