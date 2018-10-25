@@ -3,7 +3,7 @@ The todo list forms the roadmap for this project. Feel free to add. If a suggest
 IO
 --
 
-- [ ] Support older Silixa files
+- [x] Support older Silixa files
 - [ ] Support Sensornet files
 - [ ] Set compression defaults for saving to netCDF
 - [ ] Use CF-conventions when saving to netCDF where possible
