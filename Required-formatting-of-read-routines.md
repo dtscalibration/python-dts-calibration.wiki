@@ -1,5 +1,5 @@
 
-data_vars
+# data_vars
 - formatting:
 
   - {'ST': (['x', 'time'], array(), {'name': 'ST', 'description': 'Stokes intensity', 'units': '-'}),
@@ -36,16 +36,15 @@ data_vars
   - chdw, chfw <- kunnen niet gebruikt worden omdat we -nu nog- deze ook als property gebruiken
   - channel_configuration
 
-coords
+# coords
 - formatting:
   - {'x': ('x', array(), {'name': 'distance', 'description': 'Length along fiber', long_describtion:  Starting at connector of forward channel, 'units': '-'}),
-  - 
-attrs
+
+# attrs
 - formatting:
   - dictionary
-- 
+
 - Required keys:
   - isDoubleEnded: bool
   - forwardMeasurementChannel: int (1-4)
   - backwardMeasurementChannel: int (1-4)
-  - 
