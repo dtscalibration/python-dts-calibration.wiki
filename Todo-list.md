@@ -4,7 +4,7 @@ IO
 --
 
 - [x] Support older Silixa files
-- [ ] Support Sensornet files
+- [x] Support Sensornet files
 - [ ] Set compression defaults for saving to netCDF
 - [ ] Use CF-conventions when saving to netCDF where possible
 - [ ] Check default timezone ('Etc\GMT')
