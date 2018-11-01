@@ -1,15 +1,11 @@
 
 # data_vars
-- formatting:
+## formatting:
 
   - {'ST': (['x', 'time'], array(), {'name': 'ST', 'description': 'Stokes intensity', 'units': '-'}),
   - 'AST': (['x', 'time'], array(), {'name': 'AST', 'description': 'Anti-stokes intensity', 'units': '-'})}
 
-- Required variable names:
-  - x
-  - time
-
-- Recommended variable names:
+## Recommended variable names:
   - ST
   - AST
   - REV-ST
@@ -21,7 +17,7 @@
   - acquisitiontimeBW
   - filenames
 
-- Reserved variable names:
+## Reserved variable names:
   - gamma, gamma_var
   - dalpha, dalpha_var
   - alpha, alpha_var
@@ -37,14 +33,18 @@
   - channel_configuration
 
 # coords
-- formatting:
+## formatting:
   - {'x': ('x', array(), {'name': 'distance', 'description': 'Length along fiber', long_describtion:  Starting at connector of forward channel, 'units': '-'}),
 
+## Required variable names:
+  - x
+  - time
+
 # attrs
-- formatting:
+## formatting:
   - dictionary
 
-- Required keys:
+## Required keys:
   - isDoubleEnded: bool
   - forwardMeasurementChannel: int (1-4)
   - backwardMeasurementChannel: int (1-4)
