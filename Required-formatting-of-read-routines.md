@@ -2,8 +2,8 @@
 # data_vars
 ### formatting:
 
- - {'ST': (['x', 'time'], array(), {'name': 'ST', 'description': 'Stokes intensity', 'units': '-'}),
- - 'AST': (['x', 'time'], array(), {'name': 'AST', 'description': 'Anti-stokes intensity', 'units': '-'})}
+ - {'ST': (['x', 'time'], array(), {'name': 'ST', 'description': 'Stokes intensity', 'units': '-', 'long_description': ''}),
+ - 'AST': (['x', 'time'], array(), {'name': 'AST', 'description': 'Anti-stokes intensity', 'units': '-', 'long_description': ''})}
 
 ### Recommended variable names:
  - ST
@@ -34,7 +34,7 @@
 
 # coords
 ### formatting:
- - {'x': ('x', array(), {'name': 'distance', 'description': 'Length along fiber', long_describtion:  Starting at connector of forward channel, 'units': '-'}),
+ - {'x': ('x', array(), {'name': 'distance', 'description': 'Length along fiber', 'long_description':  'Starting at connector of forward channel', 'units': '-'}),
 
 ### Required variable names:
  - x
