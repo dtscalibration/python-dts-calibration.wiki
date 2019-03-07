@@ -1,6 +1,6 @@
 Towards article version
 -----------------------
-* Weighted mean forward backward
+* ~~Weighted mean forward backward~~
 * IO: read Silixav4 routine tests
 * Stokes residuals plot use imshow, optional
 * Temperature residuals plot use imshow, optional
