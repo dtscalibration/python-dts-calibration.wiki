@@ -6,7 +6,7 @@ IO
 - [x] Support older Silixa files
 - [x] Support Sensornet files
 - [x] Check double-ended Sensornet files, more software versions of Sensornet devices
-- [ ] Set compression defaults for saving to netCDF
+- [x] Set compression defaults for saving to netCDF - _xarray has default compression already_
 - [ ] Use CF-conventions when saving to netCDF where possible
 - [ ] Check default timezone ('Etc\GMT')
 
