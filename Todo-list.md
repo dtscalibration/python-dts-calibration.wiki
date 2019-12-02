@@ -5,7 +5,7 @@ IO
 
 - [x] Support older Silixa files
 - [x] Support Sensornet files
-- [ ] Check double-ended Sensornet files, more software versions of Sensornet devices
+- [x] Check double-ended Sensornet files, more software versions of Sensornet devices
 - [ ] Set compression defaults for saving to netCDF
 - [ ] Use CF-conventions when saving to netCDF where possible
 - [ ] Check default timezone ('Etc\GMT')
@@ -18,14 +18,14 @@ DataStore
 - [ ] resample method (with attributes). Currently resampling returns an xarray.DataSet object
 - [ ] Check if xarray methods return a DataStore or DataSet
 - [x] Change 'xarray.DataStore' object name to 'dtscalibration.DataStore'
-- [ ] Make sure different time coordinates are passed from the xml to the DataStore
-- [ ] Add the xml filename time to the DataStore
+- [x] Make sure different time coordinates are passed from the xml to the DataStore
+- [x] Add the xml filename time to the DataStore
 - [ ] Xarray can do out of core computing. Why are memory errors still an issue? Write solution as example notebook.
 
 Tests
 -----
 
-- [ ] Add dask test (as the tests do not use it because of the autoload of small files)
+- [x] Add dask test (as the tests do not use it because of the autoload of small files)
 - [ ] Either remove everything from codecov or make it work/update
 
 Readme/Contributing.rst
@@ -35,7 +35,7 @@ Readme/Contributing.rst
 - [ ] Add pandoc installation to guide of running tests
 - [ ] How to do a version upgrade
 - [ ] Minimum versions of the dependencies required?
-- [ ] Support Python 3.7?
+- [x] Support Python 3.7
 
 Example notebooks
 -----------------
