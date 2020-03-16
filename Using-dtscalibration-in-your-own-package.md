@@ -5,7 +5,7 @@ To make integration of dtscalibration into other people's packages easier, we ma
 
 
 The following variable names are dynamic:
-* name of the time dimension (which is derived from the st variable dimensions)
+* name of the time dimension (which is derived from the ***st*** variable dimensions)
 * names of the reference sensors/sections
 
 
