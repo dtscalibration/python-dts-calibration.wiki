@@ -12,5 +12,5 @@ The following variable names are dynamic:
 A few variable/dimension names are reserved:
 * ****x**** for the length along fiber.
 * ***st***, ***ast*** for the Stokes and anti-Stokes intensities
-* ***rast***, ***rst*** for the reverse measurement in a double-ended setup
+* ***rst***, ***rast*** for the reverse measurement in a double-ended setup
 * ***tmpf***, ***tmpb***, ***tmpw*** for the calibrated forward, backward and weighted temperatures
